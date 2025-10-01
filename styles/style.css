@@ -1,0 +1,119 @@
+.container > div {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: white; 
+    border-radius: 5px;
+}
+ .container {
+   display: grid; 
+    grid-template-columns: 1fr 1fr 1fr 1fr; 
+    grid-template-rows: 1fr 1.5fr 1fr 2fr 1fr 0.5fr; 
+    gap: 10px; 
+    max-width: 900px;
+    margin: 20px auto; 
+}
+.box1 {
+    grid-column: 1; /* Padrão, mas explícito */
+    grid-row: 1;    /* Padrão, mas explícito */
+    background-color: #5FB5C1;
+}
+
+.box2 {
+    grid-column: 2 / span 2; 
+    grid-row: 1; /* Padrão, mas explícito */
+    background-color: #88d8b0;
+    /* REMOVER: height: 90px; */
+}
+
+.box3 {
+    grid-column: 4;
+    grid-row: 1 / span 2; /* Ocupa Linhas 1 e 2 */
+    background-color: #ffc977;
+    /* REMOVER: width: 55px; e height: 83%; */
+}
+
+.box4 {
+    grid-column: 1 / span 2; 
+    grid-row: 2; /* Linha 2 */
+    background-color: #ff8c42;
+    /* REMOVER: width: 480px; */
+}
+
+.box5 {
+    grid-column: 3;
+    grid-row: 2; /* Linha 2 */
+    background-color: #ac7598;
+}
+
+.box6 {
+    grid-column: 1 / span 2;
+    grid-row: 3 / span 2; /* Ocupa Linhas 3 e 4 */
+    background-color: #5ea9ff; 
+    /* REMOVER: height: 96%; */
+}
+
+.box7 {
+    grid-column: 3;
+    grid-row: 3; /* Linha 3 */
+    background-color: #88d8b0;
+    /* REMOVER: height: 153%; */
+}
+
+.box8 {
+    grid-column: 4;
+    grid-row: 3; /* Box 8 está na Linha 3 */
+    background-color: #ffff99;
+    /* REMOVER: height: 153%; e width: 200px; */
+}
+
+.box10 {
+    grid-column: 4;
+    grid-row: 4 / span 2; /* Box 10 está na Linhas 4 e 5 */
+    background-color: #f08080; 
+    /* REMOVER: height: 153%; e width: 200px; */
+}
+
+.box9 {
+    grid-column: 3;
+    grid-row: 5 / span 2; /* Box 9 está na Linhas 5 e 6 */
+    background-color: #ff8c42; 
+    /* REMOVER: height: 400%; e width: 180px; */
+}
+
+.box11 {
+    grid-column: 1;
+    grid-row: 6; /* Box 11 está na Linha 6 */
+    background-color: #58c0c0;
+}
+
+
+
+
+/* LINHA 1 */
+.box1 { background-color: #5FB5C1; }
+.box2 { grid-column: 2 / span 2; background-color: #88d8b0; }
+.box3 { grid-column: 4; grid-row: 1 / span 2; background-color: #ffc977; } /* Linhas 1 e 2 */
+
+/* LINHA 2 */
+.box4 { grid-column: 1 / span 2; grid-row: 2; background-color: #ff8c42; }
+.box5 { grid-column: 3; grid-row: 2; background-color: #ac7598; }
+
+/* LINHA 3 */
+.box7 { grid-column: 3; grid-row: 3; background-color: #88d8b0; }
+.box8 { grid-column: 4; grid-row: 3; background-color: #ffff99; }
+
+/* LINHA 3 e 4 */
+.box6 { grid-column: 1 / span 2; grid-row: 3 / span 2; background-color: #5ea9ff; }
+
+/* LINHA 4 e 5 */
+.box10 { grid-column: 4; grid-row: 4 / span 2; background-color: #f08080; }
+
+/* LINHA 5 e 6 */
+.box9 { grid-column: 3; grid-row: 5 / span 2; background-color: #ff8c42; }
+
+/* LINHA 6 */
+.box11 { grid-column: 1; grid-row: 6; background-color: #58c0c0; }
